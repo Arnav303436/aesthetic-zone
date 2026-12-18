@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { SlidersHorizontal, X, RotateCcw } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import { ProductCard } from '../components/ProductCard';
-import type { Category, Grade, Size } from '../types';
+import type { Category, Edition, Size } from '../types';
 
 const CATEGORIES: ('All' | Category)[] = [
   'All',
@@ -16,10 +16,10 @@ const CATEGORIES: ('All' | Category)[] = [
 ];
 
 const SIZES: ('All' | Size)[] = ['All', 'XS', 'S', 'M', 'L', 'XL', 'OS'];
-const GRADES: ('All' | Grade)[] = ['All', 'A', 'B', 'Worn-in'];
+const EDITIONS: ('All' | Edition)[] = ['All', 'Limited', 'Heavyweight', 'Archive Cut'];
 
 type PriceRange = 'all' | 'under-1500' | '1500-3000' | 'above-3000';
-type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'era-oldest';
+type SortOption = 'featured' | 'price-asc' | 'price-desc' | 'name-asc';
 
 export function ShopPage() {
   const { products, wishlist } = useStore();
@@ -30,7 +30,7 @@ export function ShopPage() {
     return CATEGORIES.includes(param as Category) ? (param as Category) : 'All';
   });
   const [size, setSize] = useState<'All' | Size>('All');
-  const [grade, setGrade] = useState<'All' | Grade>('All');
+  const [edition, setEdition] = useState<'All' | Edition>('All');
   const [priceRange, setPriceRange] = useState<PriceRange>('all');
   const [wishlistOnly, setWishlistOnly] = useState(() => searchParams.get('wishlist') === 'true');
   const [sortBy, setSortBy] = useState<SortOption>('featured');
@@ -48,7 +48,7 @@ export function ShopPage() {
   const resetFilters = () => {
     setCategory('All');
     setSize('All');
-    setGrade('All');
+    setEdition('All');
     setPriceRange('all');
     setWishlistOnly(false);
     setSortBy('featured');
@@ -64,8 +64,8 @@ export function ShopPage() {
     if (size !== 'All') {
       list = list.filter((p) => p.size === size);
     }
-    if (grade !== 'All') {
-      list = list.filter((p) => p.grade === grade);
+    if (edition !== 'All') {
+      list = list.filter((p) => p.edition === edition);
     }
     if (priceRange === 'under-1500') {
       list = list.filter((p) => p.price < 1500);
@@ -82,19 +82,19 @@ export function ShopPage() {
       list.sort((a, b) => a.price - b.price);
     } else if (sortBy === 'price-desc') {
       list.sort((a, b) => b.price - a.price);
-    } else if (sortBy === 'era-oldest') {
-      list.sort((a, b) => Number(a.era) - Number(b.era));
+    } else if (sortBy === 'name-asc') {
+      list.sort((a, b) => a.name.localeCompare(b.name));
     } else {
       list.sort((a, b) => Number(b.isLatestDrop) - Number(a.isLatestDrop));
     }
 
     return list;
-  }, [products, category, size, grade, priceRange, wishlistOnly, wishlist, sortBy]);
+  }, [products, category, size, edition, priceRange, wishlistOnly, wishlist, sortBy]);
 
   const activeFilterCount =
     (category !== 'All' ? 1 : 0) +
     (size !== 'All' ? 1 : 0) +
-    (grade !== 'All' ? 1 : 0) +
+    (edition !== 'All' ? 1 : 0) +
     (priceRange !== 'all' ? 1 : 0) +
     (wishlistOnly ? 1 : 0);
 
@@ -146,24 +146,24 @@ export function ShopPage() {
         </div>
       </div>
 
-      {/* Condition Grade */}
+      {/* Edition */}
       <div>
         <h3 className="font-mono text-xs font-bold uppercase tracking-wider mb-2.5">
-          Condition Grade
+          Edition
         </h3>
         <div className="flex flex-wrap gap-1.5">
-          {GRADES.map((g) => (
+          {EDITIONS.map((ed) => (
             <button
-              key={g}
+              key={ed}
               type="button"
-              onClick={() => setGrade(g)}
+              onClick={() => setEdition(ed)}
               className={`font-mono text-xs uppercase px-2.5 py-1.5 border-2 border-ink transition-colors ${
-                grade === g
+                edition === ed
                   ? 'bg-sage text-ink font-bold'
                   : 'bg-bone text-ink hover:bg-bone-dim'
               }`}
             >
-              {g === 'All' ? 'All Grades' : `Grade ${g}`}
+              {ed === 'All' ? 'All Editions' : ed}
             </button>
           ))}
         </div>
@@ -231,7 +231,7 @@ export function ShopPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
             <span className="font-mono text-xs font-bold uppercase bg-bone border-2 border-ink px-2 py-0.5 inline-block mb-2">
-              {filteredProducts.length} of {products.length} 1-of-1 pieces
+              {filteredProducts.length} of {products.length} pieces
             </span>
             <h1 className="font-display text-5xl sm:text-6xl uppercase tracking-tight leading-none">
               The Racks
@@ -248,10 +248,10 @@ export function ShopPage() {
               onChange={(e) => setSortBy(e.target.value as SortOption)}
               className="font-mono text-xs font-bold uppercase bg-bone border-2 border-ink px-3 py-2 shadow-brutal-sm"
             >
-              <option value="featured">Featured / Drop</option>
+              <option value="featured">Featured / Drop 09</option>
               <option value="price-asc">Price: Low → High</option>
               <option value="price-desc">Price: High → Low</option>
-              <option value="era-oldest">Oldest Era First</option>
+              <option value="name-asc">Name: A → Z</option>
             </select>
           </div>
         </div>
@@ -280,7 +280,7 @@ export function ShopPage() {
             <div className="stitched-box p-10 text-center space-y-4">
               <h2 className="font-display text-3xl uppercase">Nothing matched those filters</h2>
               <p className="font-sans text-sm text-ink/80 max-w-md mx-auto">
-                Since everything here is 1 of 1, specific size + category combos sell out fast. Clear a filter to see the rest of the rack.
+                Clear a filter or reset to browse all {products.length} pieces in the current drop.
               </p>
               <button
                 type="button"

@@ -11,7 +11,7 @@ export function AboutPage() {
             Est. 2024 • Mumbai
           </span>
           <h1 className="font-display text-5xl sm:text-7xl uppercase leading-[0.9] max-w-4xl">
-            Not A Thrift Warehouse. Not A Luxury Snob.
+            Not A Mall Brand. Not A Hypebeast Markup.
           </h1>
         </div>
       </section>
@@ -21,13 +21,13 @@ export function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
             <h2 className="font-display text-3xl sm:text-4xl uppercase">
-              Built for people who hate digging through 500 polyester shirts to find one good jacket.
+              Built for people who care about weight, cut, and proportion.
             </h2>
             <p className="font-sans text-base leading-relaxed text-ink/90">
-              Aesthetic Zone started out of a two-room Bandra flat with three garment racks, a steamer, and a measuring tape. We wanted a resale store that felt like borrowing from a friend with a ridiculous archive—zero mystery sizing, zero inflated hypebeast tax, and zero fast-fashion filler.
+              Aesthetic Zone started out of a two-room Bandra studio with three garment racks, a steamer, and a measuring tape. We wanted a streetwear boutique that felt like raiding a friend&apos;s best wardrobe—zero flimsy mall fabrics, zero inflated resale markups, and zero guesswork on sizing.
             </p>
             <p className="font-sans text-base leading-relaxed text-ink/90">
-              Every Thursday at 7 PM IST, we drop 20 to 30 hand-picked 1-of-1 pieces. Everything is laundered, flat-measured in inches, and graded honestly so you know what arrives at your door before you even cut the tape.
+              Every Thursday at 7 PM IST, we drop 20 to 30 brand-new, limited-run pieces. Everything is QC-checked, flat-measured in inches, and packed crisp so you know exactly how it fits before you cut the tape.
             </p>
             <div className="pt-2">
               <Link
@@ -44,7 +44,7 @@ export function AboutPage() {
               <div className="aspect-[4/3] overflow-hidden border border-ink grain-overlay">
                 <img
                   src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1000&q=80"
-                  alt="Curated vintage clothing racks inside the Aesthetic Zone studio"
+                  alt="Curated clothing racks inside the Aesthetic Zone studio"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -65,12 +65,12 @@ export function AboutPage() {
             {[
               {
                 title: 'Real Measurements Only',
-                copy: 'Vintage tags lie. A 1995 Large fits nothing like a 2025 Large, so we measure pit-to-pit, length, and waist flat on every piece.',
+                copy: 'Generic S/M/L charts lie. We measure chest, length, shoulder, and waist flat on every piece so the fit lands right.',
                 bg: 'bg-bone',
               },
               {
-                title: 'Honest Grading',
-                copy: 'Grade A means crisp. Grade B means soft character. Worn-in means honest patina, paint flecks, or fade—priced accordingly.',
+                title: 'Heavyweight Standards',
+                copy: 'From 280gsm combed tees to 14oz rigid denim and 500gsm fleece—if the fabric feels thin, it does not make the rack.',
                 bg: 'bg-mustard',
               },
               {

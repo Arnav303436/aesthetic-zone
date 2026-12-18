@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { CheckCircle2, Camera, Banknote, PackageCheck } from 'lucide-react';
+import { CheckCircle2, Search, BellRing, PackageCheck } from 'lucide-react';
 
-export function SellWithUsPage() {
+export function RequestPage() {
   const [submitted, setSubmitted] = useState(false);
   const [form, setForm] = useState({
     name: '',
     contact: '',
     category: 'Denim',
-    brandAndItem: '',
-    grade: 'A',
-    askingPrice: '',
+    pieceName: '',
+    size: 'M',
+    budget: '',
     notes: '',
   });
 
@@ -24,13 +24,13 @@ export function SellWithUsPage() {
       <section className="border-b-2 border-ink bg-sage py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <span className="font-mono text-xs font-bold uppercase bg-bone border-2 border-ink px-2.5 py-1 inline-block mb-3">
-            Clean Out, Cash In
+            Drop 10 Sourcing
           </span>
           <h1 className="font-display text-5xl sm:text-7xl uppercase leading-[0.9] max-w-3xl">
-            Sell Your Good Stuff To Us.
+            Request A Piece For Next Drop.
           </h1>
           <p className="font-sans text-base sm:text-lg max-w-xl mt-4 text-ink/90">
-            Skip the lowball DMs and awkward meetups. If it fits the Aesthetic Zone rack, we buy it outright or give you 20% extra in store credit.
+            Looking for a specific silhouette, wash, or outerwear cut? Tell us what should make the next Aesthetic Zone drop and get first access when it lands.
           </p>
         </div>
       </section>
@@ -40,22 +40,22 @@ export function SellWithUsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
             {
-              icon: Camera,
-              step: '01 / Send Details',
-              title: 'Tell us what you have',
-              text: 'Drop the brand, era, and condition below. Looking for 90s/Y2K denim, workwear, leather, single-stitch tees, and retro sportswear.',
+              icon: Search,
+              step: '01 / Drop Your Spec',
+              title: 'Tell us the cut',
+              text: 'Share the brand, silhouette, colorway, and size you are hunting for—whether it is 14oz straight denim or a cropped canvas jacket.',
             },
             {
-              icon: Banknote,
-              step: '02 / 24h Quote',
-              title: 'Cash or +20% Credit',
-              text: 'We reply within 24 hours with a flat buyout offer via UPI or +20% bonus if you want to trade for pieces on the site.',
+              icon: BellRing,
+              step: '02 / Early Ping',
+              title: '24h early access',
+              text: 'If your requested piece makes our next monthly pull, we ping you on Instagram or email 24 hours before the public drop.',
             },
             {
               icon: PackageCheck,
-              step: '03 / Free Pickup',
-              title: 'We handle pickup',
-              text: 'Accept the quote and we schedule a doorstep pickup anywhere in India. Payout lands the same day we inspect the box.',
+              step: '03 / Crisp Dispatch',
+              title: 'Measured & shipped',
+              text: 'Every piece arrives brand new, flat-measured, and packed plastic-free from our Mumbai studio within 48 hours.',
             },
           ].map((item) => {
             const Icon = item.icon;
@@ -80,16 +80,16 @@ export function SellWithUsPage() {
         </div>
       </section>
 
-      {/* Submission Form */}
+      {/* Request Form */}
       <section className="py-12 sm:py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           {submitted ? (
             <div className="border-2 border-ink bg-mustard p-8 shadow-brutal text-center space-y-4">
               <CheckCircle2 className="w-12 h-12 mx-auto" />
-              <h2 className="font-display text-4xl uppercase">Pitch Received!</h2>
+              <h2 className="font-display text-4xl uppercase">Request Logged!</h2>
               <p className="font-sans text-base max-w-md mx-auto">
-                Thanks, {form.name || 'friend'}. Our buyers review submissions daily and will reach out on{' '}
-                <span className="font-mono font-bold">{form.contact}</span> within 24 hours.
+                Got it, {form.name || 'friend'}. We added your request to the Drop 10 sourcing sheet and will ping{' '}
+                <span className="font-mono font-bold">{form.contact}</span> if it lands.
               </p>
               <button
                 type="button"
@@ -99,15 +99,15 @@ export function SellWithUsPage() {
                     name: '',
                     contact: '',
                     category: 'Denim',
-                    brandAndItem: '',
-                    grade: 'A',
-                    askingPrice: '',
+                    pieceName: '',
+                    size: 'M',
+                    budget: '',
                     notes: '',
                   });
                 }}
                 className="font-mono text-xs font-bold uppercase px-5 py-3 bg-ink text-bone border-2 border-ink"
               >
-                Submit Another Piece
+                Request Another Piece
               </button>
             </div>
           ) : (
@@ -116,7 +116,7 @@ export function SellWithUsPage() {
               className="border-2 border-ink bg-bone p-6 sm:p-8 shadow-brutal space-y-5"
             >
               <div className="border-b-2 border-ink pb-3">
-                <h2 className="font-display text-3xl uppercase">Item Submission</h2>
+                <h2 className="font-display text-3xl uppercase">Source Request</h2>
                 <p className="font-mono text-xs uppercase text-ink/70">
                   Demo form — no backend required
                 </p>
@@ -124,11 +124,11 @@ export function SellWithUsPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="sell-name" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                  <label htmlFor="req-name" className="block font-mono text-xs font-bold uppercase mb-1.5">
                     Your Name *
                   </label>
                   <input
-                    id="sell-name"
+                    id="req-name"
                     type="text"
                     required
                     value={form.name}
@@ -138,11 +138,11 @@ export function SellWithUsPage() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="sell-contact" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                  <label htmlFor="req-contact" className="block font-mono text-xs font-bold uppercase mb-1.5">
                     Email or Instagram @ *
                   </label>
                   <input
-                    id="sell-contact"
+                    id="req-contact"
                     type="text"
                     required
                     value={form.contact}
@@ -155,11 +155,11 @@ export function SellWithUsPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label htmlFor="sell-cat" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                  <label htmlFor="req-cat" className="block font-mono text-xs font-bold uppercase mb-1.5">
                     Category
                   </label>
                   <select
-                    id="sell-cat"
+                    id="req-cat"
                     value={form.category}
                     onChange={(e) => setForm({ ...form, category: e.target.value })}
                     className="w-full border-2 border-ink bg-bone px-3 py-2.5 font-mono text-xs font-bold uppercase"
@@ -173,63 +173,66 @@ export function SellWithUsPage() {
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="sell-grade" className="block font-mono text-xs font-bold uppercase mb-1.5">
-                    Honest Condition
+                  <label htmlFor="req-size" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                    Preferred Size
                   </label>
                   <select
-                    id="sell-grade"
-                    value={form.grade}
-                    onChange={(e) => setForm({ ...form, grade: e.target.value })}
+                    id="req-size"
+                    value={form.size}
+                    onChange={(e) => setForm({ ...form, size: e.target.value })}
                     className="w-full border-2 border-ink bg-bone px-3 py-2.5 font-mono text-xs font-bold uppercase"
                   >
-                    <option value="A">Grade A (Crisp / Like New)</option>
-                    <option value="B">Grade B (Light Vintage Wear)</option>
-                    <option value="Worn-in">Worn-in (Distressed / Patina)</option>
+                    <option>XS</option>
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                    <option>XL</option>
+                    <option>OS</option>
                   </select>
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="sm:col-span-2">
-                  <label htmlFor="sell-item" className="block font-mono text-xs font-bold uppercase mb-1.5">
-                    Brand &amp; Item Name *
+                  <label htmlFor="req-item" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                    Piece / Silhouette *
                   </label>
                   <input
-                    id="sell-item"
+                    id="req-item"
                     type="text"
                     required
-                    value={form.brandAndItem}
-                    onChange={(e) => setForm({ ...form, brandAndItem: e.target.value })}
-                    placeholder="e.g. 90s Levi's 550 Relaxed Jean, Size 32"
+                    value={form.pieceName}
+                    onChange={(e) => setForm({ ...form, pieceName: e.target.value })}
+                    placeholder="e.g. Boxy Duck Canvas Jacket in Olive"
                     className="w-full border-2 border-ink bg-bone px-3 py-2.5 font-sans text-sm"
                   />
                 </div>
                 <div>
-                  <label htmlFor="sell-price" className="block font-mono text-xs font-bold uppercase mb-1.5">
-                    Target Price (₹)
+                  <label htmlFor="req-budget" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                    Target Budget (₹)
                   </label>
                   <input
-                    id="sell-price"
+                    id="req-budget"
                     type="number"
-                    min="200"
-                    value={form.askingPrice}
-                    onChange={(e) => setForm({ ...form, askingPrice: e.target.value })}
-                    placeholder="1800"
+                    min="500"
+                    value={form.budget}
+                    onChange={(e) => setForm({ ...form, budget: e.target.value })}
+                    placeholder="3500"
                     className="w-full border-2 border-ink bg-bone px-3 py-2.5 font-mono text-sm"
                   />
                 </div>
               </div>
 
               <div>
-                <label htmlFor="sell-notes" className="block font-mono text-xs font-bold uppercase mb-1.5">
-                  Flaws / Measurements / Notes
+                <label htmlFor="req-notes" className="block font-mono text-xs font-bold uppercase mb-1.5">
+                  Fit / Colorway / Reference Notes
                 </label>
                 <textarea
-                  id="sell-notes"
+                  id="req-notes"
                   rows={3}
                   value={form.notes}
                   onChange={(e) => setForm({ ...form, notes: e.target.value })}
-                  placeholder="Any fading, pinholes, or Google Drive photo link..."
+                  placeholder="Preferred chest/waist measurement, wash, or reference link..."
                   className="w-full border-2 border-ink bg-bone px-3 py-2.5 font-sans text-sm"
                 />
               </div>
@@ -238,7 +241,7 @@ export function SellWithUsPage() {
                 type="submit"
                 className="w-full py-3.5 bg-tomato text-ink font-mono text-sm font-bold uppercase border-2 border-ink shadow-brutal hover:bg-mustard transition-colors"
               >
-                Send For Quote
+                Submit Source Request
               </button>
             </form>
           )}

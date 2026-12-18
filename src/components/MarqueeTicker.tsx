@@ -4,12 +4,12 @@ interface MarqueeTickerProps {
 }
 
 const DEFAULT_ITEMS = [
-  'NEW DROP',
-  'ONE OF ONE',
-  'PRE-LOVED',
+  'NEW DROP 09',
+  'LIMITED RUN',
+  'BRAND NEW',
   'NO RESTOCKS',
   'SHIPPING PAN-INDIA',
-  'CURATED VINTAGE',
+  'HEAVYWEIGHT CUTS',
 ];
 
 export function MarqueeTicker({

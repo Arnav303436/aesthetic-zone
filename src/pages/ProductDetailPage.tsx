@@ -21,7 +21,7 @@ export function ProductDetailPage() {
       <div className="max-w-4xl mx-auto px-4 py-20 text-center space-y-4">
         <h1 className="font-display text-5xl uppercase">Piece Not Found</h1>
         <p className="font-sans text-base text-ink/80">
-          This 1-of-1 item might have moved or the link is mistyped.
+          This piece might have moved or the link is mistyped.
         </p>
         <Link
           to="/shop"
@@ -37,12 +37,12 @@ export function ProductDetailPage() {
   const saved = isWishlisted(product.id);
   const pairsWithProducts = products.filter((p) => product.pairsWith.includes(p.id));
 
-  const gradeBadgeColor =
-    product.grade === 'A'
-      ? 'bg-sage'
-      : product.grade === 'B'
+  const editionBadgeColor =
+    product.edition === 'Limited'
+      ? 'bg-tomato'
+      : product.edition === 'Heavyweight'
       ? 'bg-mustard'
-      : 'bg-tomato';
+      : 'bg-sage';
 
   const measurementEntries = Object.entries(product.measurements).filter(
     ([, val]) => Boolean(val)
@@ -60,7 +60,7 @@ export function ProductDetailPage() {
             <ArrowLeft className="w-4 h-4" /> Back to Racks
           </Link>
           <span className="font-mono text-xs uppercase text-ink/70">
-            {product.category} / {product.era}
+            {product.category} / {product.dropCode}
           </span>
         </div>
       </div>
@@ -76,7 +76,7 @@ export function ProductDetailPage() {
               className="w-full h-full object-cover"
             />
             <span className="absolute top-3 left-3 font-mono text-xs font-bold uppercase bg-mustard border-2 border-ink px-2.5 py-1 shadow-brutal-sm -rotate-2">
-              1 of 1 — No Restock
+              {product.dropCode} — No Restock
             </span>
           </div>
 
@@ -113,12 +113,12 @@ export function ProductDetailPage() {
                 {product.brand}
               </span>
               <span className="font-mono text-xs font-bold uppercase border border-ink px-2 py-0.5 bg-bone-dim">
-                Circa {product.era}
+                {product.dropCode}
               </span>
               <span
-                className={`font-mono text-xs font-bold uppercase border border-ink px-2 py-0.5 ${gradeBadgeColor}`}
+                className={`font-mono text-xs font-bold uppercase border border-ink px-2 py-0.5 ${editionBadgeColor}`}
               >
-                Grade {product.grade}
+                {product.edition}
               </span>
             </div>
 
@@ -141,11 +141,11 @@ export function ProductDetailPage() {
             {product.story}
           </p>
 
-          {/* Size & Condition Boxes */}
+          {/* Size & Fabric Boxes */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="border-2 border-ink bg-bone p-3.5 shadow-brutal-sm">
               <span className="font-mono text-[11px] font-bold uppercase text-ink/65 block mb-1">
-                Tagged / Fit Size
+                Size &amp; Silhouette
               </span>
               <p className="font-display text-2xl">{product.size}</p>
               <p className="font-mono text-xs mt-1">{product.fitNote}</p>
@@ -153,13 +153,13 @@ export function ProductDetailPage() {
 
             <div className="border-2 border-ink bg-bone p-3.5 shadow-brutal-sm">
               <span className="font-mono text-[11px] font-bold uppercase text-ink/65 block mb-1">
-                Condition Note
+                Fabric &amp; Finish
               </span>
               <p className="font-mono text-xs font-bold uppercase mb-1">
-                Grade {product.grade}
+                {product.edition}
               </p>
               <p className="font-sans text-xs leading-snug text-ink/85">
-                {product.conditionNote}
+                {product.fabricNote}
               </p>
             </div>
           </div>
@@ -225,7 +225,7 @@ export function ProductDetailPage() {
 
           <div className="flex items-center gap-2 font-mono text-xs text-ink/75 pt-1">
             <ShieldCheck className="w-4 h-4 shrink-0" />
-            <span>Washed, steamed &amp; authenticated. Ships plastic-free within 48h.</span>
+            <span>Brand-new, unworn &amp; QC-checked. Ships plastic-free within 48h.</span>
           </div>
         </div>
       </section>

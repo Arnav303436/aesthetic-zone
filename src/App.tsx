@@ -6,7 +6,7 @@ import { Footer } from './components/Footer';
 import { HomePage } from './pages/HomePage';
 import { ShopPage } from './pages/ShopPage';
 import { ProductDetailPage } from './pages/ProductDetailPage';
-import { SellWithUsPage } from './pages/SellWithUsPage';
+import { RequestPage } from './pages/RequestPage';
 import { AboutPage } from './pages/AboutPage';
 
 export function App() {
@@ -20,7 +20,8 @@ export function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/shop" element={<ShopPage />} />
               <Route path="/product/:slug" element={<ProductDetailPage />} />
-              <Route path="/sell" element={<SellWithUsPage />} />
+              <Route path="/request" element={<RequestPage />} />
+              <Route path="/sell" element={<Navigate to="/request" replace />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>

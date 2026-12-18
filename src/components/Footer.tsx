@@ -25,7 +25,7 @@ export function Footer() {
             First dibs on every Thursday drop.
           </h2>
           <p className="font-sans text-sm text-bone/80 max-w-sm">
-            No spam, no weekly essays. Just a text-only heads-up 15 minutes before new 1-of-1 racks go live.
+            No spam, no weekly essays. Just a text-only heads-up 15 minutes before new limited-run racks go live.
           </p>
 
           {subscribed ? (
@@ -69,17 +69,17 @@ export function Footer() {
             </li>
             <li>
               <Link to="/shop?category=Denim" className="hover:underline">
-                Vintage Denim
+                Denim
               </Link>
             </li>
             <li>
               <Link to="/shop?category=Jackets" className="hover:underline">
-                Workwear & Jackets
+                Workwear &amp; Jackets
               </Link>
             </li>
             <li>
-              <Link to="/sell" className="hover:underline">
-                Sell With Us
+              <Link to="/request" className="hover:underline">
+                Source Request
               </Link>
             </li>
             <li>
@@ -93,12 +93,12 @@ export function Footer() {
         {/* Locations & Details */}
         <div className="md:col-span-4 space-y-3">
           <h3 className="font-mono text-xs font-bold uppercase tracking-widest text-mustard">
-            Studio & Dispatch
+            Studio &amp; Dispatch
           </h3>
           <p className="font-mono text-xs leading-relaxed text-bone/85">
-            Bandra West Warehouse, Mumbai 400050
+            Bandra West Studio, Mumbai 400050
             <br />
-            Open for weekend rack pulls: Sat–Sun, 12–8 PM
+            Open for weekend walk-ins: Sat–Sun, 12–8 PM
           </p>
           <p className="font-mono text-xs text-bone/70">
             hello@aestheticzone.in • @aestheticzone.in
@@ -113,7 +113,7 @@ export function Footer() {
             AESTHETIC ZONE
           </p>
           <p className="font-mono text-[11px] uppercase text-bone/60">
-            © {new Date().getFullYear()} Aesthetic Zone. Pre-loved only.
+            © {new Date().getFullYear()} Aesthetic Zone. Limited drops only.
           </p>
         </div>
       </div>

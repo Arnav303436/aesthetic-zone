@@ -34,7 +34,7 @@ const BENTO_CATEGORIES: {
     name: 'Tees',
     span: 'md:col-span-1',
     bg: 'bg-bone',
-    tag: 'Single-Stitch & Heavy',
+    tag: 'Boxy & Heavyweight',
     image:
       'https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=600&q=80',
   },
@@ -67,8 +67,8 @@ const BENTO_CATEGORIES: {
 const IG_FEED = [
   {
     src: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80',
-    alt: 'Sorted vintage tees on wooden hangers',
-    caption: 'Thursday rack prep',
+    alt: 'Curated tees on wooden hangers',
+    caption: 'Thursday drop prep',
   },
   {
     src: 'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=600&q=80',
@@ -82,18 +82,18 @@ const IG_FEED = [
   },
   {
     src: 'https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80',
-    alt: 'Stack of folded pre-loved cotton shirts',
-    caption: 'Freshly steamed',
+    alt: 'Stack of folded heavyweight cotton shirts',
+    caption: 'Fresh out the box',
   },
   {
     src: 'https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=600&q=80',
-    alt: 'Vintage denim jacket close up',
-    caption: 'Grade A patina',
+    alt: 'Denim jacket detail',
+    caption: '14oz rigid denim',
   },
   {
     src: 'https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=600&q=80',
     alt: 'Y2K styling on urban street',
-    caption: '2003 called',
+    caption: 'Drop 09 lookbook',
   },
 ];
 
@@ -127,15 +127,15 @@ export function HomePage() {
             </div>
 
             <h1 className="font-display text-6xl sm:text-7xl md:text-8xl xl:text-[7.2rem] uppercase leading-[0.88] tracking-tight text-ink">
-              WEAR IT
+              OWN THE
               <br />
               <span className="inline-block bg-tomato text-ink px-3 border-2 border-ink shadow-brutal mt-2 -rotate-1">
-                AGAIN.
+                DROP.
               </span>
             </h1>
 
             <p className="font-sans text-base sm:text-lg max-w-md leading-relaxed text-ink/90">
-              Curated pre-loved denim, heavy workwear, and 90s sportswear. Every piece is one of one—measured by hand, steamed, and ready for a second life.
+              Brand-new, limited-run streetwear, 14oz denim, and archival-cut outerwear. Measured flat, packed crisp, and gone once a batch sells out.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -146,21 +146,21 @@ export function HomePage() {
                 Shop Latest Drop <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                to="/sell"
+                to="/request"
                 className="inline-flex items-center gap-2 font-mono text-sm font-bold uppercase px-6 py-3.5 bg-bone text-ink border-2 border-ink shadow-brutal hover:bg-mustard transition-colors"
               >
-                Sell Your Closet
+                Request A Piece
               </Link>
             </div>
 
             <div className="grid grid-cols-3 gap-3 pt-4 border-t-2 border-dashed border-ink/40 max-w-md">
               <div>
-                <p className="font-display text-2xl">1 OF 1</p>
-                <p className="font-mono text-[11px] uppercase text-ink/75">No restocks</p>
+                <p className="font-display text-2xl">BRAND NEW</p>
+                <p className="font-mono text-[11px] uppercase text-ink/75">Unworn stock</p>
               </div>
               <div>
-                <p className="font-display text-2xl">GRADED</p>
-                <p className="font-mono text-[11px] uppercase text-ink/75">A / B / Worn-in</p>
+                <p className="font-display text-2xl">LIMITED</p>
+                <p className="font-mono text-[11px] uppercase text-ink/75">No restocks</p>
               </div>
               <div>
                 <p className="font-display text-2xl">48H</p>
@@ -174,14 +174,14 @@ export function HomePage() {
             <div className="grid grid-cols-2 gap-4 sm:gap-5 max-w-lg mx-auto">
               {/* Photo 1 */}
               <Link
-                to="/product/90s-levis-501-sunfaded-indigo"
+                to="/product/sunfaded-501-straight-indigo"
                 className="group relative border-2 border-ink bg-bone p-2 shadow-brutal -rotate-2 hover:rotate-0 transition-transform"
               >
                 <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 w-14 h-4 bg-mustard border border-ink/40 opacity-90 z-10" aria-hidden="true" />
                 <div className="aspect-[4/5] overflow-hidden border border-ink grain-overlay">
                   <img
                     src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
-                    alt="90s Levi's 501 sun-faded denim"
+                    alt="Sun-faded 501 straight denim"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
@@ -193,14 +193,14 @@ export function HomePage() {
 
               {/* Photo 2 */}
               <Link
-                to="/product/carhartt-detroit-canvas-work-jacket"
+                to="/product/detroit-duck-canvas-work-jacket"
                 className="group relative border-2 border-ink bg-bone p-2 shadow-brutal rotate-2 translate-y-4 hover:rotate-0 transition-transform"
               >
                 <span className="absolute -top-2.5 left-1/2 -translate-x-1/2 w-14 h-4 bg-sage border border-ink/40 opacity-90 z-10" aria-hidden="true" />
                 <div className="aspect-[4/5] overflow-hidden border border-ink grain-overlay">
                   <img
                     src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80"
-                    alt="Carhartt duck canvas work jacket"
+                    alt="Duck canvas work jacket"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
@@ -212,25 +212,25 @@ export function HomePage() {
 
               {/* Photo 3 */}
               <Link
-                to="/product/nike-center-swoosh-nylon-track-top"
+                to="/product/colorblock-nylon-track-jacket"
                 className="group relative border-2 border-ink bg-bone p-2 shadow-brutal rotate-1 hover:rotate-0 transition-transform"
               >
                 <div className="aspect-[4/5] overflow-hidden border border-ink grain-overlay">
                   <img
                     src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=600&q=80"
-                    alt="90s Nike nylon track jacket"
+                    alt="Colorblock nylon track jacket"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <div className="pt-2 flex items-center justify-between font-mono text-[11px] font-bold">
-                  <span>NIKE 98</span>
+                  <span>NIKE TRACK</span>
                   <span>₹2,950</span>
                 </div>
               </Link>
 
               {/* Photo 4 */}
               <Link
-                to="/product/oakley-y2k-wrap-sport-sunglasses"
+                to="/product/y2k-wraparound-speed-shades"
                 className="group relative border-2 border-ink bg-bone p-2 shadow-brutal -rotate-2 translate-y-4 hover:rotate-0 transition-transform"
               >
                 <span className="absolute -bottom-2 -right-2 font-mono text-[10px] font-bold uppercase bg-tomato text-ink border-2 border-ink px-2 py-0.5 rotate-3 z-10">
@@ -239,12 +239,12 @@ export function HomePage() {
                 <div className="aspect-[4/5] overflow-hidden border border-ink grain-overlay">
                   <img
                     src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=80"
-                    alt="Oakley Y2K wraparound sunglasses"
+                    alt="Wraparound speed sunglasses"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <div className="pt-2 flex items-center justify-between font-mono text-[11px] font-bold">
-                  <span>OAKLEY 05</span>
+                  <span>OAKLEY WRAP</span>
                   <span>₹3,400</span>
                 </div>
               </Link>
@@ -259,7 +259,7 @@ export function HomePage() {
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
               <span className="font-mono text-xs font-bold uppercase bg-ink text-bone px-2.5 py-1 inline-block mb-2">
-                Fresh Off The Steamer
+                Fresh Off The Rack
               </span>
               <h2 className="font-display text-4xl sm:text-5xl uppercase tracking-tight">
                 Latest Drop
@@ -397,20 +397,20 @@ export function HomePage() {
             {[
               {
                 num: '01',
-                title: 'We Source',
-                copy: 'We dig through deadstock bales, collector closets, and vintage warehouses across India and abroad so you do not have to.',
+                title: 'We Curate',
+                copy: 'Every drop is hand-selected around archival silhouettes—heavyweight duck canvas, 14oz denim, and 90s boxy fits.',
                 accent: 'bg-mustard',
               },
               {
                 num: '02',
-                title: 'We Curate',
-                copy: 'Every garment is washed, steamed, flat-measured, and graded honestly (A, B, or Worn-in). Flaws are always photographed.',
+                title: 'We Measure',
+                copy: 'No guessing size charts. Every piece is quality-checked, flat-measured in inches, and tagged with real fit notes.',
                 accent: 'bg-sage',
               },
               {
                 num: '03',
-                title: 'You Wear',
-                copy: 'One of one. Ships plastic-free within 48 hours from our Mumbai studio. Once a piece sells, the listing is gone for good.',
+                title: 'You Cop',
+                copy: 'Limited quantities per drop. Ships plastic-free within 48 hours from our Mumbai studio—once a batch sells out, it is gone.',
                 accent: 'bg-tomato',
               },
             ].map((step) => (
@@ -440,49 +440,49 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* SUSTAINABILITY STATS STRIP */}
+      {/* STUDIO SPECS STRIP */}
       <section className="border-b-2 border-ink bg-tomato text-ink py-10 sm:py-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center sm:text-left">
           <div className="border-2 border-ink bg-bone p-5 shadow-brutal">
-            <p className="font-display text-4xl sm:text-5xl">2,400+</p>
+            <p className="font-display text-4xl sm:text-5xl">280+ GSM</p>
             <p className="font-mono text-xs font-bold uppercase mt-1">
-              Garments kept out of landfills since 2024
+              Heavyweight tees &amp; 500gsm fleece staples
             </p>
           </div>
           <div className="border-2 border-ink bg-bone p-5 shadow-brutal">
-            <p className="font-display text-4xl sm:text-5xl">6.4M L</p>
+            <p className="font-display text-4xl sm:text-5xl">100% NEW</p>
             <p className="font-mono text-xs font-bold uppercase mt-1">
-              Estimated water saved vs. new fast fashion
+              Brand-new, unworn &amp; QC-inspected stock
             </p>
           </div>
           <div className="border-2 border-ink bg-bone p-5 shadow-brutal">
-            <p className="font-display text-4xl sm:text-5xl">100%</p>
+            <p className="font-display text-4xl sm:text-5xl">48 HOURS</p>
             <p className="font-mono text-xs font-bold uppercase mt-1">
-              Hand-checked, steamed &amp; measured flat
+              Fast pan-India dispatch from Mumbai
             </p>
           </div>
         </div>
       </section>
 
-      {/* SELL TO US CTA */}
+      {/* SOURCE REQUEST CTA */}
       <section className="border-b-2 border-ink bg-sage text-ink py-14 sm:py-18">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div className="max-w-xl space-y-3">
             <span className="font-mono text-xs font-bold uppercase bg-bone border-2 border-ink px-2.5 py-1 inline-block">
-              Closet Cleanout
+              Drop 10 Wishlist
             </span>
             <h2 className="font-display text-4xl sm:text-6xl uppercase leading-[0.92]">
-              Got good stuff sitting in the back?
+              Hunting for a specific silhouette?
             </h2>
             <p className="font-sans text-base text-ink/90">
-              Send us photos of your vintage denim, jackets, or deadstock tees. Get a cash UPI quote or +20% store credit within 24 hours.
+              Tell us the jacket, denim cut, or colorway you want in Drop 10. Our sourcing team takes direct requests before every monthly pull.
             </p>
           </div>
           <Link
-            to="/sell"
+            to="/request"
             className="shrink-0 inline-flex items-center gap-2 font-mono text-sm font-bold uppercase px-7 py-4 bg-ink text-bone border-2 border-ink shadow-brutal hover:bg-mustard hover:text-ink transition-colors"
           >
-            Sell With Us <ArrowRight className="w-4 h-4" />
+            Request A Piece <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
       </section>
@@ -500,7 +500,7 @@ export function HomePage() {
               </h2>
             </div>
             <p className="font-mono text-xs uppercase text-ink/75">
-              Tag us in your 1-of-1 fits
+              Tag us in your Drop 09 fits
             </p>
           </div>
 

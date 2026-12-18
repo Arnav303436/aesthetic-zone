@@ -6,7 +6,7 @@ export type Category =
   | 'Vintage Sportswear'
   | 'Accessories';
 
-export type Grade = 'A' | 'B' | 'Worn-in';
+export type Edition = 'Limited' | 'Heavyweight' | 'Archive Cut';
 
 export type Size = 'XS' | 'S' | 'M' | 'L' | 'XL' | 'OS';
 
@@ -28,10 +28,10 @@ export interface Product {
   category: Category;
   size: Size;
   fitNote: string;
-  grade: Grade;
-  conditionNote: string;
+  edition: Edition;
+  fabricNote: string;
   price: number;
-  era: string;
+  dropCode: string;
   colorway: string;
   isLatestDrop: boolean;
   images: string[];

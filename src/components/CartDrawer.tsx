@@ -51,7 +51,7 @@ export function CartDrawer() {
               Your Bag ({cart.length})
             </h2>
             <p className="font-mono text-[11px] font-bold uppercase mt-1">
-              Every piece is 1 of 1 — no holds
+              Limited drop — free shipping over ₹2,999
             </p>
           </div>
           <button
@@ -69,16 +69,16 @@ export function CartDrawer() {
           {checkedOut ? (
             <div className="border-2 border-ink bg-sage p-6 text-center space-y-3 shadow-brutal my-8">
               <CheckCircle2 className="w-10 h-10 mx-auto text-ink" />
-              <h3 className="font-display text-2xl uppercase">Order Reserved</h3>
+              <h3 className="font-display text-2xl uppercase">Order Confirmed</h3>
               <p className="font-mono text-xs">
-                Demo checkout complete. Your 1-of-1 pieces are packed in spirit.
+                Demo checkout complete. Your limited-drop order is packed in spirit.
               </p>
             </div>
           ) : cart.length === 0 ? (
             <div className="stitched-box p-8 text-center space-y-4 my-8">
               <p className="font-display text-2xl uppercase">Bag is empty</p>
               <p className="font-sans text-sm text-ink/80">
-                Nothing in here yet. Good stuff moves fast.
+                Nothing in here yet. Good drops move fast.
               </p>
               <Link
                 to="/shop"
@@ -131,7 +131,7 @@ export function CartDrawer() {
 
                   <div className="flex items-center justify-between pt-2">
                     <span className="font-mono text-[10px] uppercase px-1.5 py-0.5 border border-ink bg-bone-dim">
-                      Grade {item.grade}
+                      {item.edition}
                     </span>
                     <span className="font-mono text-sm font-bold">
                       ₹{item.price.toLocaleString('en-IN')}

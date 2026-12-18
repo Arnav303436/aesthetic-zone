@@ -35,7 +35,7 @@ export function Navbar() {
         >
           <span>Aesthetic Zone</span>
           <span className="hidden sm:inline-block font-mono text-[10px] font-bold bg-tomato text-ink border-2 border-ink px-1.5 py-0.5 -rotate-3">
-            1/1
+            09
           </span>
         </Link>
 
@@ -44,8 +44,8 @@ export function Navbar() {
           <NavLink to="/shop" className={navLinkClass}>
             Shop All
           </NavLink>
-          <NavLink to="/sell" className={navLinkClass}>
-            Sell With Us
+          <NavLink to="/request" className={navLinkClass}>
+            Source Request
           </NavLink>
           <NavLink to="/about" className={navLinkClass}>
             About
@@ -95,11 +95,11 @@ export function Navbar() {
             Shop All
           </Link>
           <Link
-            to="/sell"
+            to="/request"
             onClick={() => setMobileOpen(false)}
             className="font-mono text-sm font-bold uppercase py-2.5 px-3 border-2 border-ink bg-bone hover:bg-mustard"
           >
-            Sell With Us
+            Source Request
           </Link>
           <Link
             to="/about"

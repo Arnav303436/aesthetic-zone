@@ -13,12 +13,12 @@ export function ProductCard({ product, tiltDirection = 'left' }: ProductCardProp
   const inBag = isInCart(product.id);
   const saved = isWishlisted(product.id);
 
-  const gradeBadgeColor =
-    product.grade === 'A'
-      ? 'bg-sage text-ink'
-      : product.grade === 'B'
+  const editionBadgeColor =
+    product.edition === 'Limited'
+      ? 'bg-tomato text-ink'
+      : product.edition === 'Heavyweight'
       ? 'bg-mustard text-ink'
-      : 'bg-tomato text-ink';
+      : 'bg-sage text-ink';
 
   const hoverTilt =
     tiltDirection === 'left' ? 'hover:-rotate-1' : 'hover:rotate-1';
@@ -38,9 +38,9 @@ export function ProductCard({ product, tiltDirection = 'left' }: ProductCardProp
           />
         </Link>
 
-        {/* Sticker: 1 of 1 */}
+        {/* Sticker: Drop Code */}
         <span className="absolute top-2.5 left-2.5 font-mono text-[10px] font-bold uppercase tracking-wider bg-mustard text-ink border-2 border-ink px-2 py-0.5 shadow-brutal-sm -rotate-2">
-          1 of 1
+          {product.dropCode}
         </span>
 
         {/* Wishlist Heart */}
@@ -84,9 +84,9 @@ export function ProductCard({ product, tiltDirection = 'left' }: ProductCardProp
 
         <div className="flex items-center justify-between gap-2 pt-2 border-t-2 border-dashed border-ink/30">
           <span
-            className={`font-mono text-[10px] font-bold uppercase px-2 py-0.5 border border-ink ${gradeBadgeColor}`}
+            className={`font-mono text-[10px] font-bold uppercase px-2 py-0.5 border border-ink ${editionBadgeColor}`}
           >
-            Grade {product.grade}
+            {product.edition}
           </span>
 
           <button
