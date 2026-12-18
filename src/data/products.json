@@ -1,0 +1,568 @@
+[
+  {
+    "id": "az-001",
+    "slug": "90s-levis-501-sunfaded-indigo",
+    "name": "90s 501 Sun-Faded Straight",
+    "brand": "Levi's",
+    "category": "Denim",
+    "size": "M",
+    "fitNote": "32W x 30L — relaxed straight leg",
+    "grade": "B",
+    "conditionNote": "Natural honeycombing and soft cuff fray. Zero structural flaws.",
+    "price": 2650,
+    "era": "1996",
+    "colorway": "Washed Indigo",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1582552938357-32b906df40cb?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "waist": "32 in",
+      "inseam": "30 in",
+      "rise": "11.5 in"
+    },
+    "story": "Pulled from a Delhi warehouse bale. Thick 14oz cotton that has already done the hard work of breaking in.",
+    "pairsWith": ["az-003", "az-007", "az-019"]
+  },
+  {
+    "id": "az-002",
+    "slug": "carhartt-detroit-canvas-work-jacket",
+    "name": "Duck Canvas Work Jacket",
+    "brand": "Carhartt",
+    "category": "Jackets",
+    "size": "L",
+    "fitNote": "Boxy cropped workwear cut",
+    "grade": "Worn-in",
+    "conditionNote": "Paint flecks on left sleeve, broken-in collar, brass zip runs smooth.",
+    "price": 4600,
+    "era": "2002",
+    "colorway": "Tobacco Brown",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "24 in",
+      "length": "25.5 in",
+      "shoulder": "20 in"
+    },
+    "story": "Heavy blanket-lined canvas with honest wear. The kind of patina you cannot fake in a factory.",
+    "pairsWith": ["az-001", "az-009", "az-020"]
+  },
+  {
+    "id": "az-003",
+    "slug": "single-stitch-soundgarden-bootleg-tee",
+    "name": "Washed Heavyweight Graphic Tee",
+    "brand": "Screen Stars",
+    "category": "Tees",
+    "size": "L",
+    "fitNote": "Boxy vintage L — slightly dropped shoulder",
+    "grade": "B",
+    "conditionNote": "Soft charcoal fade, subtle cracking on chest print, intact neckline.",
+    "price": 1450,
+    "era": "1994",
+    "colorway": "Faded Charcoal",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "22.5 in",
+      "length": "27.5 in",
+      "shoulder": "20.5 in"
+    },
+    "story": "Single-stitch hems, paper-thin collar feel without being flimsy. Ready for daily rotation.",
+    "pairsWith": ["az-001", "az-006", "az-017"]
+  },
+  {
+    "id": "az-004",
+    "slug": "diesel-y2k-low-rise-moto-denim",
+    "name": "Y2K Paneled Moto Denim",
+    "brand": "Diesel",
+    "category": "Y2K",
+    "size": "S",
+    "fitNote": "28W x 31L — mid-low rise bootcut",
+    "grade": "A",
+    "conditionNote": "Crisp hardware, minimal heel drag, clean pocket embroidery.",
+    "price": 3200,
+    "era": "2004",
+    "colorway": "Dirty Stonewash",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1604176354204-9268737828e4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "waist": "28 in",
+      "inseam": "31 in",
+      "rise": "9 in"
+    },
+    "story": "Peak mid-2000s Italian denim engineering. Articulated knee seams and heavy contrast stitching.",
+    "pairsWith": ["az-011", "az-018", "az-021"]
+  },
+  {
+    "id": "az-005",
+    "slug": "nike-center-swoosh-nylon-track-top",
+    "name": "90s Colorblock Nylon Track Jacket",
+    "brand": "Nike",
+    "category": "Vintage Sportswear",
+    "size": "M",
+    "fitNote": "Relaxed raglan sleeve",
+    "grade": "A",
+    "conditionNote": "Elastic cuffs still snappy, embroidered swoosh intact, clean mesh lining.",
+    "price": 2950,
+    "era": "1998",
+    "colorway": "Forest / Cream / Navy",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "23 in",
+      "length": "26 in",
+      "shoulder": "19 in"
+    },
+    "story": "Crisp crinkle nylon with bold paneling. Works zipped all the way up or thrown over a tee.",
+    "pairsWith": ["az-008", "az-012", "az-019"]
+  },
+  {
+    "id": "az-006",
+    "slug": "dickies-874-broken-in-carpenter",
+    "name": "Double-Knee Carpenter Pant",
+    "brand": "Dickies",
+    "category": "Denim",
+    "size": "L",
+    "fitNote": "34W x 30L — wide straight",
+    "grade": "Worn-in",
+    "conditionNote": "Softened twill with minor knee scuffing. Zero tears.",
+    "price": 1850,
+    "era": "2006",
+    "colorway": "Khaki Bone",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "waist": "34 in",
+      "inseam": "30 in",
+      "rise": "12 in"
+    },
+    "story": "Already past the stiff cardboard phase. Sits clean over sneakers or boots.",
+    "pairsWith": ["az-003", "az-014", "az-022"]
+  },
+  {
+    "id": "az-007",
+    "slug": "starter-chicago-bulls-satin-bomber",
+    "name": "90s Quilted Satin Dugout Jacket",
+    "brand": "Starter",
+    "category": "Jackets",
+    "size": "XL",
+    "fitNote": "Oversized boxy fit",
+    "grade": "B",
+    "conditionNote": "Minor pilling on striped rib knit, satin shell glossy and clean.",
+    "price": 4200,
+    "era": "1995",
+    "colorway": "Tomato Red / Black",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1559551409-dadc959f76b8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "26 in",
+      "length": "27.5 in",
+      "shoulder": "22 in"
+    },
+    "story": "Heavyweight quilted lining with snap front. Loud in the right way.",
+    "pairsWith": ["az-001", "az-009", "az-017"]
+  },
+  {
+    "id": "az-008",
+    "slug": "adidas-three-stripe-ringer-tee",
+    "name": "70s Cut-and-Sew Ringer Tee",
+    "brand": "Adidas",
+    "category": "Vintage Sportswear",
+    "size": "S",
+    "fitNote": "Trim vintage fit",
+    "grade": "B",
+    "conditionNote": "Soft cotton-poly blend, slight yellowing on cream collar.",
+    "price": 1250,
+    "era": "1984",
+    "colorway": "Mustard / Ink",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "19 in",
+      "length": "25 in",
+      "shoulder": "17 in"
+    },
+    "story": "True retro proportion with contrast sleeve stripes. Easy under a work jacket.",
+    "pairsWith": ["az-005", "az-010", "az-021"]
+  },
+  {
+    "id": "az-009",
+    "slug": "ralph-lauren-oxford-oversized-shirt",
+    "name": "Garment-Dyed Heavy Oxford",
+    "brand": "Polo Ralph Lauren",
+    "category": "Tees",
+    "size": "L",
+    "fitNote": "Classic relaxed drape",
+    "grade": "A",
+    "conditionNote": "All buttons intact, crisp collar points, zero staining.",
+    "price": 1950,
+    "era": "2001",
+    "colorway": "Sage Olive",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "23.5 in",
+      "length": "30 in",
+      "shoulder": "19.5 in"
+    },
+    "story": "Heavyweight cotton oxford worn open over a white rib tank or buttoned up.",
+    "pairsWith": ["az-002", "az-006", "az-015"]
+  },
+  {
+    "id": "az-010",
+    "slug": "wrangler-rustler-black-denim",
+    "name": "Overdyed Jet Black Straight Jean",
+    "brand": "Wrangler",
+    "category": "Denim",
+    "size": "M",
+    "fitNote": "31W x 32L — high-rise straight",
+    "grade": "A",
+    "conditionNote": "Deep matte black wash, crisp leather patch, zero hem wear.",
+    "price": 2300,
+    "era": "1999",
+    "colorway": "Pitch Black",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "waist": "31 in",
+      "inseam": "32 in",
+      "rise": "11.5 in"
+    },
+    "story": "Structured cowboy-cut denim without the stretch. Holds its silhouette all day.",
+    "pairsWith": ["az-003", "az-013", "az-020"]
+  },
+  {
+    "id": "az-011",
+    "slug": "y2k-zip-up-velour-track-hoodie",
+    "name": "Y2K Contrast Piped Track Zip",
+    "brand": "Kappa",
+    "category": "Y2K",
+    "size": "XS",
+    "fitNote": "Cropped fitted silhouette",
+    "grade": "A",
+    "conditionNote": "Clean two-way zip, plush fabric, zero pulls.",
+    "price": 2100,
+    "era": "2003",
+    "colorway": "Espresso / Cream",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "17.5 in",
+      "length": "20.5 in",
+      "shoulder": "15.5 in"
+    },
+    "story": "Early-2000s studio zip with taped sleeve logo. Sharp with low-rise denim.",
+    "pairsWith": ["az-004", "az-018", "az-021"]
+  },
+  {
+    "id": "az-012",
+    "slug": "umbro-drill-pullover-windbreaker",
+    "name": "90s Diamond Logo Drill Top",
+    "brand": "Umbro",
+    "category": "Vintage Sportswear",
+    "size": "L",
+    "fitNote": "Boxy terrace fit",
+    "grade": "B",
+    "conditionNote": "Light fade on navy cotton, crisp embroidered crest.",
+    "price": 2450,
+    "era": "1997",
+    "colorway": "Navy / Red",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1578932750294-f5075e85f44a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "24.5 in",
+      "length": "26.5 in",
+      "shoulder": "21 in"
+    },
+    "story": "UK football terrace classic in heavy brushed cotton. No flimsy polyester here.",
+    "pairsWith": ["az-005", "az-006", "az-019"]
+  },
+  {
+    "id": "az-013",
+    "slug": "levis-type-iii-sherpa-trucker",
+    "name": "Type III Sherpa Lined Trucker",
+    "brand": "Levi's",
+    "category": "Jackets",
+    "size": "M",
+    "fitNote": "Standard boxy trucker",
+    "grade": "B",
+    "conditionNote": "Warm cream sherpa lining gently matted, copper snaps all work.",
+    "price": 3850,
+    "era": "1993",
+    "colorway": "Mid-Wash Blue",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1576871337622-98d48d1cf531?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548126032-079a0fb0099d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "22 in",
+      "length": "24.5 in",
+      "shoulder": "18.5 in"
+    },
+    "story": "Winter-ready denim jacket with quilted sleeve lining for easy layering.",
+    "pairsWith": ["az-010", "az-014", "az-017"]
+  },
+  {
+    "id": "az-014",
+    "slug": "harley-davidson-sunbleached-pocket-tee",
+    "name": "Sun-Bleached Flame Pocket Tee",
+    "brand": "Harley-Davidson",
+    "category": "Tees",
+    "size": "XL",
+    "fitNote": "Generous boxy XL",
+    "grade": "Worn-in",
+    "conditionNote": "Two tiny pinholes near bottom hem, soft washed-out black.",
+    "price": 1750,
+    "era": "2000",
+    "colorway": "Washed Ash",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "24 in",
+      "length": "29 in",
+      "shoulder": "22 in"
+    },
+    "story": "Back hit graphic with front chest pocket. Drapes like a dream.",
+    "pairsWith": ["az-006", "az-013", "az-022"]
+  },
+  {
+    "id": "az-015",
+    "slug": "gap-reverse-weave-arch-crewneck",
+    "name": "Heavyweight Arch Logo Crew",
+    "brand": "GAP",
+    "category": "Vintage Sportswear",
+    "size": "M",
+    "fitNote": "Boxy 90s fleece",
+    "grade": "A",
+    "conditionNote": "Thick fleece interior still plush, embroidered felt letters crisp.",
+    "price": 2200,
+    "era": "1999",
+    "colorway": "Oatmeal Heather",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1578932750294-f5075e85f44a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "23 in",
+      "length": "26 in",
+      "shoulder": "20 in"
+    },
+    "story": "Before fast fashion ruined fleece weights. A 500gsm staple that stands on its own.",
+    "pairsWith": ["az-001", "az-009", "az-019"]
+  },
+  {
+    "id": "az-016",
+    "slug": "lee-ribbed-corduroy-flare-pants",
+    "name": "Wide-Wale Corduroy Flare",
+    "brand": "Lee",
+    "category": "Y2K",
+    "size": "S",
+    "fitNote": "27W x 30L — slim hip to flare",
+    "grade": "A",
+    "conditionNote": "Zero bald spots on corduroy ribs, original brass zip.",
+    "price": 2400,
+    "era": "2002",
+    "colorway": "Mustard Ochre",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "waist": "27 in",
+      "inseam": "30 in",
+      "rise": "9.5 in"
+    },
+    "story": "Warm ochre wide-wale cord that instantly anchors a monochrome top.",
+    "pairsWith": ["az-011", "az-018", "az-021"]
+  },
+  {
+    "id": "az-017",
+    "slug": "oakley-y2k-wrap-sport-sunglasses",
+    "name": "2000s Wraparound Speed Shades",
+    "brand": "Oakley",
+    "category": "Accessories",
+    "size": "OS",
+    "fitNote": "Standard adult wrap fit",
+    "grade": "B",
+    "conditionNote": "Hairline micro-scuff on right lens (invisible when worn), tight hinges.",
+    "price": 3400,
+    "era": "2005",
+    "colorway": "Metallic Silver / Smoke",
+    "isLatestDrop": true,
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "dimensions": "142mm width / 128mm temple"
+    },
+    "story": "Original sculpted O-Matter frame. Comes with a generic hard clamshell case.",
+    "pairsWith": ["az-003", "az-004", "az-007"]
+  },
+  {
+    "id": "az-018",
+    "slug": "y2k-mesh-layering-baby-tee",
+    "name": "Printed Mesh Baby Tee",
+    "brand": "Custo Barcelona",
+    "category": "Y2K",
+    "size": "XS",
+    "fitNote": "Stretch fitted crop",
+    "grade": "A",
+    "conditionNote": "Vibrant graphic print, zero snags in mesh.",
+    "price": 1350,
+    "era": "2001",
+    "colorway": "Multi / Tomato",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "16.5 in",
+      "length": "19 in",
+      "shoulder": "14.5 in"
+    },
+    "story": "Peak early-2000s collage print on breathable stretch jersey.",
+    "pairsWith": ["az-004", "az-016", "az-021"]
+  },
+  {
+    "id": "az-019",
+    "slug": "stussy-waxed-canvas-camp-cap",
+    "name": "Washed Canvas 5-Panel Cap",
+    "brand": "Stüssy",
+    "category": "Accessories",
+    "size": "OS",
+    "fitNote": "Adjustable nylon strapback",
+    "grade": "A",
+    "conditionNote": "Clean sweatband, crisp embroidered front patch.",
+    "price": 1150,
+    "era": "2008",
+    "colorway": "Sage Green",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "dimensions": "54cm - 61cm adjustable"
+    },
+    "story": "Low-profile unstructured crown that packs flat into any bag.",
+    "pairsWith": ["az-001", "az-005", "az-015"]
+  },
+  {
+    "id": "az-020",
+    "slug": "leather-racer-cafe-jacket",
+    "name": "Distressed Lambskin Moto Jacket",
+    "brand": "Schott NYC",
+    "category": "Jackets",
+    "size": "M",
+    "fitNote": "Trim cafe racer cut",
+    "grade": "Worn-in",
+    "conditionNote": "Supple creases on elbows, heavy YKK zips, clean quilted lining.",
+    "price": 4800,
+    "era": "1992",
+    "colorway": "Charcoal Black",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "21.5 in",
+      "length": "24 in",
+      "shoulder": "18.5 in"
+    },
+    "story": "Thirty years of softening already done for you. Heavyweight grain with zero cracking.",
+    "pairsWith": ["az-002", "az-010", "az-017"]
+  },
+  {
+    "id": "az-021",
+    "slug": "leather-stud-utility-crossbody",
+    "name": "Y2K Hardware Shoulder Bag",
+    "brand": "Fossil",
+    "category": "Accessories",
+    "size": "OS",
+    "fitNote": "Adjustable crossbody strap",
+    "grade": "B",
+    "conditionNote": "Polished brass buckles, clean cotton lining, soft leather patina.",
+    "price": 1900,
+    "era": "2004",
+    "colorway": "Cognac Brown",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "dimensions": "28cm x 18cm x 8cm"
+    },
+    "story": "Fits a film camera, wallet, keys, and a paperback without bulking up.",
+    "pairsWith": ["az-004", "az-011", "az-016"]
+  },
+  {
+    "id": "az-022",
+    "slug": "heavy-cotton-blank-box-tee",
+    "name": "Garment-Washed Boxy Blank Tee",
+    "brand": "Russell Athletic",
+    "category": "Tees",
+    "size": "M",
+    "fitNote": "Cropped boxy fit",
+    "grade": "A",
+    "conditionNote": "Thick 280gsm cotton, zero fading or pilling.",
+    "price": 899,
+    "era": "1998",
+    "colorway": "Bone Cream",
+    "isLatestDrop": false,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "measurements": {
+      "chest": "21.5 in",
+      "length": "25.5 in",
+      "shoulder": "19.5 in"
+    },
+    "story": "The foundational 90s blank. High ribbed collar that never goes bacon-neck.",
+    "pairsWith": ["az-006", "az-014", "az-019"]
+  }
+]
